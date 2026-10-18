@@ -1,31 +1,24 @@
-<h1 align="center">Hi 👋, I'm Rimsha Sajid</h1>
-<h3 align="center">Aspiring AI Full-Stack Developer | Currently Learning Frontend Development</h3>
+Hi 👋, I'm Rimsha Sajid
+🎓 BSCS Student | Aspiring AI Full-Stack Developer
+I'm a Computer Science student passionate about web development, technology, and continuous learning. Currently, I'm focused on strengthening my frontend development skills and building a strong foundation for my future in full-stack development and artificial intelligence.
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=rimshasajid-1&label=Profile%20views&color=0e75b6&style=flat" alt="rimshasajid-1" /> </p>
+* 🌱 I'm currently learning HTML, CSS, JavaScript, and responsive web design.
+* 💻 I'm focused on building practical projects and improving my coding skills.
+* 🎨 I enjoy exploring UI design and creating user-friendly web experiences.
+* 🤝 I'm looking to connect with experienced developers and learn from their journey in tech.
+* 💬 Ask me about HTML, CSS, JavaScript, Bootstrap, and frontend fundamentals.
+* ⚡ Fun fact: I love turning ideas into interactive web experiences.
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=rimshasajid-1" alt="rimshasajid-1" /></a> </p>
+🌐 Connect with Me
+<p align="left"> <a href="https://github.com/RimshaSajid-1"> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /> </a> <a href="https://www.linkedin.com/in/rimsha-sajid-738287437/?isSelfProfile=true"> <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /> </a> </p>
+💻 Languages and Tools
+<p align="left"> <a href="https://www.w3.org/html/"> <img src="https://skillicons.dev/icons?i=html" width="45" height="45" alt="HTML5" /> </a> <a href="https://www.w3schools.com/css/"> <img src="https://skillicons.dev/icons?i=css" width="45" height="45" alt="CSS3" /> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"> <img src="https://skillicons.dev/icons?i=js" width="45" height="45" alt="JavaScript" /> </a> <a href="https://getbootstrap.com/"> <img src="https://skillicons.dev/icons?i=bootstrap" width="45" height="45" alt="Bootstrap" /> </a> <a href="https://www.figma.com/"> <img src="https://skillicons.dev/icons?i=figma" width="45" height="45" alt="Figma" /> </a> <a href="https://www.python.org/"> <img src="https://skillicons.dev/icons?i=python" width="45" height="45" alt="Python" /> </a> <a href="https://git-scm.com/"> <img src="https://skillicons.dev/icons?i=git" width="45" height="45" alt="Git" /> </a> <a href="https://github.com/"> <img src="https://skillicons.dev/icons?i=github" width="45" height="45" alt="GitHub" /> </a> <a href="https://code.visualstudio.com/"> <img src="https://skillicons.dev/icons?i=vscode" width="45" height="45" alt="VS Code" /> </a> </p>
+🎯 My Goals
 
-- 🔭 Currently working on **Strengthening my frontend development skills through hands-on coding practice and projects.**
+* Build responsive, accessible, and user-friendly websites.
+* Strengthen JavaScript and problem-solving skills.
+* Learn modern frontend and backend technologies.
+* Explore artificial intelligence and machine learning.
+* Become an AI Full-Stack Developer.
 
-- 🌱 I’m currently learning **JavaScript, React, responsive design, and modern frontend development**
-
-- 👯 I’m looking to collaborate on **Open-source projects and modern web applications**
-
-- 🤝 I’m looking to **connect with experienced developers and learn from their journey in tech.**
-
-- 💬 Ask me about **HTML, CSS, JavaScript, responsive web design, and frontend fundamentals**
-
-- ⚡ Fun fact **I love turning ideas into interactive web experiences.**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> </p>
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=rimshasajid-1&show_icons=true&locale=en&layout=compact" alt="rimshasajid-1" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=rimshasajid-1&show_icons=true&locale=en" alt="rimshasajid-1" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=rimshasajid-1&" alt="rimshasajid-1" /></p>
+<p align="center"> <i>"Learning, building, and growing — one project at a time."</i> </p>
